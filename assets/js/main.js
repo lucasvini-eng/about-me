@@ -1,17 +1,16 @@
 function applyPortfolioLinks(config) {
     if (!config) return;
 
-    const mailtoHref = `mailto:${config.email}`;
-    const whatsappHref = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(config.whatsappMessage)}`;
-
     const linkTargets = [
+        { ids: ['nav-projects', 'mobile-projects'], href: config.projectsUrl },
         { ids: ['nav-github', 'mobile-github'], href: config.githubUrl },
         { ids: ['nav-linkedin', 'mobile-linkedin'], href: config.linkedinUrl },
-        { ids: ['submenu-email', 'mobile-submenu-email', 'cta-email'], href: mailtoHref },
-        { ids: ['submenu-whatsapp', 'mobile-submenu-whatsapp', 'cta-whatsapp'], href: whatsappHref }
+        { ids: ['submenu-email', 'mobile-submenu-email', 'cta-email'], href: config.emailUrl },
+        { ids: ['submenu-whatsapp', 'mobile-submenu-whatsapp', 'cta-whatsapp'], href: config.whatsappUrl }
     ];
 
     linkTargets.forEach(({ ids, href }) => {
+        if (!href) return;
         ids.forEach(id => {
             const el = document.getElementById(id);
             if (el) el.href = href;

@@ -76,7 +76,6 @@ window.initNavigation = function () {
     const navItems = document.querySelectorAll('.nav-item');
     const sections = [
         { id: 'sobre-mim', el: document.getElementById('sobre-mim') },
-        { id: 'projetos', el: document.getElementById('projetos') },
         { id: 'contatos', el: document.getElementById('contatos') }
     ];
 
