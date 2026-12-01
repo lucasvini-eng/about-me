@@ -1,0 +1,57 @@
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFFFFF;
+    color: #18181B;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.typing-cursor::after {
+    content: '|';
+    color: #2D9BAE;
+    font-weight: 400;
+    margin-left: 2px;
+    animation: blinkCursor 0.85s step-end infinite;
+}
+
+.typing-done::after {
+    content: '';
+    animation: none;
+}
+
+@keyframes blinkCursor {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+.dropdown-panel {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.dropdown-panel.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.typewriter-shell {
+    display: grid;
+}
+
+.typewriter-ghost {
+    grid-area: 1 / 1;
+    visibility: hidden;
+    pointer-events: none;
+    user-select: none;
+}
+
+.typewriter-live {
+    grid-area: 1 / 1;
+}

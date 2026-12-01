@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio profissional de Lucas Vinicius — Software Engineer | DevOps & Cloud.">
+    <title>Lucas Vinicius · About me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+</head>
+<body class="bg-white text-ink-primary overflow-x-hidden selection:bg-accent-light selection:text-accent">
+
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-ink-border">
+        <div class="max-w-[920px] mx-auto px-6 h-16 flex items-center justify-between md:justify-center relative">
+            <span class="md:hidden text-sm font-semibold tracking-tight text-ink-primary">Lucas Vinicius</span>
+
+            <nav aria-label="Navegação principal" class="hidden md:flex items-center space-x-9 text-[13px]">
+                <a href="#sobre-mim" data-nav-link="sobre-mim" class="nav-item relative py-5 font-semibold tracking-wider uppercase text-ink-primary transition-colors">
+                    SOBRE MIM
+                    <span class="nav-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-accent transition-opacity duration-200 opacity-100"></span>
+                </a>
+                <a href="#projetos" data-nav-link="projetos" class="nav-item relative py-5 font-medium text-ink-secondary hover:text-ink-primary transition-colors">
+                    Projetos
+                    <span class="nav-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-accent transition-opacity duration-200 opacity-0"></span>
+                </a>
+                <a id="nav-github" href="https://github.com" target="_blank" rel="noopener noreferrer" class="py-5 font-medium text-ink-secondary hover:text-ink-primary transition-colors">
+                    GitHub
+                </a>
+                <a id="nav-linkedin" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="py-5 font-medium text-ink-secondary hover:text-ink-primary transition-colors">
+                    LinkedIn
+                </a>
+
+                <div class="relative" id="desktop-contact-dropdown">
+                    <button type="button" id="desktop-contact-btn" aria-expanded="false" aria-haspopup="true" class="nav-item relative py-5 font-medium text-ink-secondary hover:text-ink-primary transition-colors inline-flex items-center gap-1 focus:outline-none">
+                        <span>Contatos</span>
+                        <svg id="desktop-contact-chevron" class="w-3.5 h-3.5 text-ink-muted transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                        <span class="nav-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-accent transition-opacity duration-200 opacity-0"></span>
+                    </button>
+
+                    <div id="desktop-contact-menu" role="menu" class="dropdown-panel absolute right-0 mt-1 w-48 bg-white border border-ink-border rounded-xl shadow-[0_8px_24px_rgba(0,0,0,0.06)] py-1.5 z-50">
+                        <a id="submenu-email" href="mailto:contato@lucasvinicius.dev" role="menuitem" class="flex items-center justify-between px-4 py-2.5 text-[13px] font-medium text-ink-primary hover:bg-accent-light/60 transition-colors">
+                            <span class="flex items-center gap-2.5">
+                                <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                Email
+                            </span>
+                            <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
+                        </a>
+                        <a id="submenu-whatsapp" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" role="menuitem" class="flex items-center justify-between px-4 py-2.5 text-[13px] font-medium text-ink-primary hover:bg-accent-light/60 transition-colors">
+                            <span class="flex items-center gap-2.5">
+                                <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                WhatsApp
+                            </span>
+                            <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
+                        </a>
+                        <div class="my-1 border-t border-ink-border"></div>
+                        <a href="#contatos" role="menuitem" class="block px-4 py-2 text-[12px] text-ink-muted hover:text-ink-primary transition-colors">
+                            Ir para seção de contatos
+                        </a>
+                    </div>
+                </div>
+            </nav>
+
+            <button type="button" id="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" class="md:hidden p-2 -mr-2 text-ink-primary rounded-lg hover:bg-gray-100 focus:outline-none">
+                <svg id="mobile-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="7" x2="20" y2="7"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="17" x2="20" y2="17"></line>
+                </svg>
+                <svg id="mobile-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-ink-border px-6 py-4 space-y-2">
+            <a href="#sobre-mim" class="mobile-nav-link block py-2 text-sm font-semibold text-accent">SOBRE MIM</a>
+            <a href="#projetos" class="mobile-nav-link block py-2 text-sm font-medium text-ink-secondary hover:text-ink-primary">Projetos</a>
+            <a id="mobile-github" href="https://github.com" target="_blank" rel="noopener noreferrer" class="block py-2 text-sm font-medium text-ink-secondary hover:text-ink-primary">GitHub</a>
+            <a id="mobile-linkedin" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="block py-2 text-sm font-medium text-ink-secondary hover:text-ink-primary">LinkedIn</a>
+
+            <div class="pt-1">
+                <button type="button" id="mobile-contact-toggle" aria-expanded="false" class="w-full flex items-center justify-between py-2 text-sm font-medium text-ink-secondary hover:text-ink-primary">
+                    <span>Contatos</span>
+                    <svg id="mobile-contact-chevron" class="w-4 h-4 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div id="mobile-contact-submenu" class="hidden pl-4 pt-1 pb-2 space-y-2 border-l-2 border-accent-line ml-1">
+                    <a id="mobile-submenu-email" href="mailto:contato@lucasvinicius.dev" class="flex items-center justify-between py-1.5 text-sm text-ink-primary">
+                        <span class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            Email
+                        </span>
+                        <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                        </svg>
+                    </a>
+                    <a id="mobile-submenu-whatsapp" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-1.5 text-sm text-ink-primary">
+                        <span class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                            </svg>
+                            WhatsApp
+                        </span>
+                        <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre-mim" class="max-w-[920px] mx-auto px-6 pt-16 pb-20 md:pt-20 md:pb-24">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-9 text-center sm:text-left">
+                <div class="w-28 h-28 md:w-[124px] md:h-[124px] rounded-[28px] bg-accent-light flex items-center justify-center shrink-0 overflow-hidden">
+                    <svg class="w-9 h-9 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-label="Avatar de Lucas Vinicius">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+
+                <div>
+                    <h1 class="text-3xl sm:text-[42px] md:text-[46px] font-bold tracking-tight text-ink-primary leading-[1.12]">
+                        Lucas Vinicius
+                    </h1>
+                    <p class="mt-2.5 text-sm sm:text-[15px] text-ink-muted font-normal tracking-normal">
+                        Software Engineer <span class="mx-1 text-ink-muted/70">|</span> DevOps &amp; Cloud
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="trajetoria" class="max-w-[920px] mx-auto px-6 pt-4 pb-24 md:pb-32">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-10 items-start">
+
+                <div class="md:col-span-4 md:sticky md:top-28">
+                    <p class="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink-muted">
+                        01 — MINHA TRAJETÓRIA
+                    </p>
+
+                    <h2 class="mt-4 text-[32px] sm:text-[36px] font-bold tracking-tight text-ink-primary leading-[1.15]">
+                        Aprender.<br>
+                        Construir.<br>
+                        Evoluir.
+                    </h2>
+
+                    <div class="mt-4 min-h-[44px]">
+                        <p id="typing-trajectory" class="text-[13px] leading-[1.6] text-ink-muted typing-cursor" aria-label="Da primeira tela de login aos próximos desafios em tecnologia."></p>
+                    </div>
+
+                    <div class="w-5 h-[2px] bg-accent mt-6 mb-6"></div>
+
+                    <div>
+                        <p class="text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-muted mb-2.5">
+                            INTERESSES
+                        </p>
+                        <ul class="space-y-1.5 text-[13px] font-medium text-ink-primary">
+                            <li>Backend</li>
+                            <li>Engenharia de dados</li>
+                            <li>DevSecOps</li>
+                            <li>Cloud</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="projetos" class="md:col-span-8 md:pl-6 scroll-mt-24">
+                    <div class="relative">
+                        <div class="absolute left-[15px] top-4 bottom-12 w-[1.5px] bg-accent-line" aria-hidden="true"></div>
+
+                        <div class="space-y-10 md:space-y-11">
+
+                            <article class="relative flex items-start gap-5 sm:gap-6">
+                                <div class="relative z-10 w-8 h-8 rounded-full bg-accent-light flex items-center justify-center shrink-0 mt-0.5 ring-4 ring-white">
+                                    <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6"></polyline>
+                                        <polyline points="8 6 2 12 8 18"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="pt-0.5">
+                                    <span class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-accent">
+                                        2022
+                                    </span>
+                                    <h3 class="mt-1 text-[16px] font-bold text-ink-primary leading-snug">
+                                        O primeiro contato com a tecnologia
+                                    </h3>
+                                    <p class="mt-2 text-[13.5px] leading-[1.68] text-ink-secondary">
+                                        Descobri o universo da tecnologia, em específico a área de programação, quando criei minha primeira tela de login com HTML, CSS e JavaScript, incluindo uma validação simples.
+                                    </p>
+                                </div>
+                            </article>
+
+                            <article class="relative flex items-start gap-5 sm:gap-6">
+                                <div class="relative z-10 w-8 h-8 rounded-full bg-accent-light flex items-center justify-center shrink-0 mt-0.5 ring-4 ring-white">
+                                    <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                    </svg>
+                                </div>
+                                <div class="pt-0.5">
+                                    <span class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-accent">
+                                        2023
+                                    </span>
+                                    <h3 class="mt-1 text-[16px] font-bold text-ink-primary leading-snug">
+                                        Uma nova perspectiva
+                                    </h3>
+                                    <p class="mt-2 text-[13.5px] leading-[1.68] text-ink-secondary">
+                                        Em 2023, decidi ingressar na graduação em Sistemas de Informação e, ao longo do curso, percebi que a área vai muito além de programar e usar ferramentas: tudo faz parte de um contexto interligado.
+                                    </p>
+                                </div>
+                            </article>
+
+                            <article class="relative flex items-start gap-5 sm:gap-6">
+                                <div class="relative z-10 w-8 h-8 rounded-full bg-accent-light flex items-center justify-center shrink-0 mt-0.5 ring-4 ring-white">
+                                    <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                                    </svg>
+                                </div>
+                                <div class="pt-0.5">
+                                    <span class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-accent">
+                                        2023 — 2025
+                                    </span>
+                                    <h3 class="mt-1 text-[16px] font-bold text-ink-primary leading-snug">
+                                        Da teoria aos dados reais
+                                    </h3>
+                                    <p class="mt-2 text-[13.5px] leading-[1.68] text-ink-secondary">
+                                        Ainda em 2023, conquistei um estágio em análise de dados, onde passei dois anos conhecendo de perto os processos internos de uma empresa em diversos setores. Nesse período, construí relatórios com Power BI, desenvolvi automações com Python e tive contato com conceitos de engenharia de dados.
+                                    </p>
+                                </div>
+                            </article>
+
+                            <article class="relative flex items-start gap-5 sm:gap-6">
+                                <div class="relative z-10 w-8 h-8 rounded-full bg-accent-light flex items-center justify-center shrink-0 mt-0.5 ring-4 ring-white">
+                                    <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                        <path d="m9 12 2 2 4-4"></path>
+                                    </svg>
+                                </div>
+                                <div class="pt-0.5">
+                                    <span class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-accent">
+                                        AO LONGO DA JORNADA
+                                    </span>
+                                    <h3 class="mt-1 text-[16px] font-bold text-ink-primary leading-snug">
+                                        Além do código
+                                    </h3>
+                                    <p class="mt-2 text-[13.5px] leading-[1.68] text-ink-secondary">
+                                        Como sempre gostei de construir soluções para problemas reais, aprofundei meus estudos em engenharia de software, com ênfase em backend, dados e segurança de sistemas. Foi nesse caminho que conheci o DevOps/DevSecOps, que une o código à infraestrutura responsável por colocá-lo em produção. Com o avanço da IA, percebi que os desafios de qualidade e segurança tendem a crescer ainda mais nos próximos anos, e isso reforçou meu interesse pela área.
+                                    </p>
+                                </div>
+                            </article>
+
+                            <article class="relative flex items-start gap-5 sm:gap-6">
+                                <div class="relative z-10 w-8 h-8 rounded-full bg-accent-light flex items-center justify-center shrink-0 mt-0.5 ring-4 ring-white">
+                                    <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                                        <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                                        <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                                        <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                                    </svg>
+                                </div>
+                                <div class="pt-0.5">
+                                    <span class="block text-[10px] font-semibold uppercase tracking-[0.08em] text-accent">
+                                        2026 · AGORA
+                                    </span>
+                                    <h3 class="mt-1 text-[16px] font-bold text-ink-primary leading-snug">
+                                        O próximo capítulo
+                                    </h3>
+                                    <p class="mt-2 text-[13.5px] leading-[1.68] text-ink-secondary">
+                                        Hoje, em 2026, estou concluindo a graduação e pretendo me especializar em DevSecOps e Cloud. Busco minha inserção no mercado em vagas como Engenheiro de Software Backend, Engenheiro de Dados.
+                                    </p>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contatos" class="border-t border-ink-border scroll-mt-16">
+            <div class="max-w-[920px] mx-auto px-6 py-16 md:py-20">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+                    <div>
+                        <p class="text-[10px] font-semibold uppercase tracking-[0.12em] text-ink-muted">
+                            02 — CONTATOS
+                        </p>
+                        <h2 class="mt-3 text-2xl sm:text-[28px] font-bold tracking-tight text-ink-primary">
+                            Vamos construir algo juntos?
+                        </h2>
+                        <p class="mt-2 text-[13.5px] text-ink-muted">
+                            Aberto a oportunidades em software e dados.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                        <a id="cta-email" href="mailto:contato@lucasvinicius.dev" class="group inline-flex items-center justify-between sm:justify-start gap-6 px-4 py-3 bg-white border border-ink-border rounded-xl text-[13px] font-medium text-ink-primary hover:border-accent/60 hover:bg-accent-light/25 transition-all duration-200">
+                            <span class="flex items-center gap-2.5">
+                                <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span>Email</span>
+                            </span>
+                            <svg class="w-3.5 h-3.5 text-accent transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
+                        </a>
+
+                        <a id="cta-whatsapp" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between sm:justify-start gap-6 px-4 py-3 bg-white border border-ink-border rounded-xl text-[13px] font-medium text-ink-primary hover:border-accent/60 hover:bg-accent-light/25 transition-all duration-200">
+                            <span class="flex items-center gap-2.5">
+                                <svg class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <span>WhatsApp</span>
+                            </span>
+                            <svg class="w-3.5 h-3.5 text-accent transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7"></path>
+                                <path d="M7 7h10v10"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="rodape" class="border-t border-ink-border bg-white">
+        <div class="max-w-[920px] mx-auto px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+                <p class="text-[12px] font-semibold text-ink-primary">Lucas Vinicius</p>
+                <p class="text-[11px] text-ink-muted mt-0.5">Software Engineer</p>
+            </div>
+
+            <div class="min-h-[18px]">
+                <p id="typing-footer" class="text-[11px] text-ink-muted typing-cursor" aria-label="Aprendizado contínuo. Soluções reais."></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/typewriter.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
